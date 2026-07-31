@@ -1,0 +1,30 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+
+# Logs and temporary output
+*.log
+*.tmp
+*.swp
+
+# Agent and evaluation artifacts
+/.codex/
+/.omo/
+/outputs/
+
+# Infinite Coach learning state, if a user opts into project-local storage
+/.infinite-coach-state/
+/infinite-coach-state/
+/learner-profile.md
+/consent.md
+/journals/
+/checkpoints/
+/topics/

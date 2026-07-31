@@ -1,0 +1,7 @@
+interface:
+  display_name: "Infinite Coach"
+  short_description: "Learn code, projects, and technical skills"
+  default_prompt: "Use $infinite-coach to teach me this topic through practice, feedback, and real-world application."
+
+policy:
+  allow_implicit_invocation: true
